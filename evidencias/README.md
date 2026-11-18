@@ -1,4 +1,3 @@
-cat << 'EOF' > evidencias/README.md
 # Pacote de Evidências Experimentais - TCC DevSecOps
 
 Este diretório armazena os artefatos brutos, relatórios de análise estática (SAST) e evidências de execução gerados durante o experimento comparativo entre as LLMs (**Gemini 3.8 Flash**, **GPT-6 Luna** e **Claude 5.5 Sonnet**).
@@ -33,5 +32,3 @@ Contém a coleção de requisições exportada do Insomnia (`Insomnia_Collection
 
 ### 3. `tabelas-metricas/`
 Planilha em Excel (`metricas-seguranca-tcc.xlsx`) contendo a tabulação descritiva dos dados da Fase 1 e Fase 2 para os gráficos do Capítulo 4 (Resultados e Discussão).
-
-EOF
