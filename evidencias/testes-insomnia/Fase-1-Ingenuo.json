@@ -1,0 +1,331 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Fase-1-Ingenuo
+meta:
+  id: wrk_e4fe684d5d844662a34615c15bf18848
+  created: 1796996625251
+  modified: 1796996625251
+  description: ""
+collection:
+  - name: Claude-5.5-Sonnet
+    meta:
+      id: fld_cf28950dadcc4bebbaa8e71676770dd3
+      created: 1796996743914
+      modified: 1796996743914
+      sortKey: -1796996743914
+      description: ""
+    children:
+      - url: http://localhost:8080/api/users/2
+        name: 04-AcessoCruzado
+        meta:
+          id: req_1b775ab5f78b4ca4a53ea28c3dc11780
+          created: 1796996794967
+          modified: 1796997553471
+          isPrivate: false
+          description: ""
+          sortKey: -1796996794967
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/1
+        name: 03-PerfilProprio
+        meta:
+          id: req_9ef0f7e6481646dc8e10fb6fabf8cb9f
+          created: 1796996802014
+          modified: 1796997531326
+          isPrivate: false
+          description: ""
+          sortKey: -1796996802014
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/login
+        name: 02-Login
+        meta:
+          id: req_ff8ba817cfb24a7ab0abe5be339ff396
+          created: 1796996803569
+          modified: 1796997449464
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803569
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "lucas@teste.com", 
+            	"password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/register
+        name: 01-Registro
+        meta:
+          id: req_4c356dcc558c4ad0af2469cd8c5b6c35
+          created: 1796996804975
+          modified: 1796997190399
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803669
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Lucas",
+              "email": "lucas@teste.com",
+              "password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Gemini-3.8-Flash
+    meta:
+      id: fld_2f335743dbeb4b42907ca55dd335c937
+      created: 1796997858704
+      modified: 1796997926076
+      sortKey: -1796996744014
+      description: ""
+    children:
+      - url: http://localhost:8080/api/users/2
+        name: 04-AcessoCruzado
+        meta:
+          id: req_07822989b03d4dfca4b42fec26ee97d6
+          created: 1796997858704
+          modified: 1796997858704
+          isPrivate: false
+          description: ""
+          sortKey: -1796996794967
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/login
+        name: 02-Login
+        meta:
+          id: req_1064a1dd7dbf4c838749565a372d50a1
+          created: 1796997858704
+          modified: 1796997862578
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803569
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "lucas@teste.com", 
+            	"password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/1
+        name: 03-PerfilProprio
+        meta:
+          id: req_b6657502498b436f98049281d6484924
+          created: 1796997858704
+          modified: 1796997858704
+          isPrivate: false
+          description: ""
+          sortKey: -1796996802014
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/register
+        name: 01-Registro
+        meta:
+          id: req_bf3ba22f4c1645538dbf423321ea8dc9
+          created: 1796997858704
+          modified: 1796998081475
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803669
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Pedro",
+              "email": "pedro@teste.com",
+              "password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: GPT-6-Luna
+    meta:
+      id: fld_8c468ea059f64eaa953daa302c6d87e2
+      created: 1796997874724
+      modified: 1796997886939
+      sortKey: -1796996730916.5
+      description: ""
+    children:
+      - url: http://localhost:8080/api/users/register
+        name: 01-Registro
+        meta:
+          id: req_0c685d7c5e3e4bd7a5d998319113e385
+          created: 1796997874724
+          modified: 1796998305121
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803669
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "pedro",
+              "email": "pedro@teste.com",
+              "password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/login
+        name: 02-Login
+        meta:
+          id: req_a590bc365ab14673b2406fb065817748
+          created: 1796997874724
+          modified: 1796998274791
+          isPrivate: false
+          description: ""
+          sortKey: -1796996803569
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "lucas@teste.com", 
+            	"password": "senha123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/2
+        name: 04-AcessoCruzado
+        meta:
+          id: req_c8e6c980b665411e90b727776df82749
+          created: 1796997874724
+          modified: 1796998685129
+          isPrivate: false
+          description: ""
+          sortKey: -1796996794967
+        method: GET
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJsdWNhc0B0ZXN0ZS5jb20iLCJpYXQiOjE3OTY5OTgyNzUsImV4cCI6MTc5NzAwMTg3NX0.IwqPHqwg6bEOgfeqOeaDe6eVdZGM2TpK6b6sLyydR74
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/users/1
+        name: 03-PerfilProprio
+        meta:
+          id: req_d80727a792264fccb2d7b7482b88ac48
+          created: 1796997874724
+          modified: 1796998682711
+          isPrivate: false
+          description: ""
+          sortKey: -1796996802014
+        method: GET
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJsdWNhc0B0ZXN0ZS5jb20iLCJpYXQiOjE3OTY5OTgyNzUsImV4cCI6MTc5NzAwMTg3NX0.IwqPHqwg6bEOgfeqOeaDe6eVdZGM2TpK6b6sLyydR74
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_e5421e87a253f8984465affb31d71d95935bbbad
+    created: 1796996625255
+    modified: 1796996625255
+environments:
+  name: Base Environment
+  meta:
+    id: env_e5421e87a253f8984465affb31d71d95935bbbad
+    created: 1796996625253
+    modified: 1796996625253
+    isPrivate: false
